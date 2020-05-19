@@ -24,4 +24,5 @@ Debemos aprender una cosa nueva cada día.
 ### CHUNKS
 Esta técnica permite dividir la información en trozos pequeños, por ejemplo un numero de celular conviene aprenderlo de 3 dígitos en 3 dígitos para que sea más fácil, podemos hacer una analogía y decir que nuestro cerebro almacena información como si fuera una estructura de datos(PILA) donde cada celda almacena un trozo de información y de esa forma se clasifica y agrupa mejor los datos.
 
-
+_Hacer apuntes ayuda muchisimo, pero tomar fotos no._
+### Notas de Cornell
